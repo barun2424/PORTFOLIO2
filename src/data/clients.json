@@ -1,0 +1,107 @@
+[
+  {
+    "id": "manipur-gov",
+    "name": "Government of Manipur",
+    "category": "Government",
+    "description": "State administrative media campaigns, official announcement visuals, and public design guidelines.",
+    "logo": "/images/clients/manipur.png"
+  },
+  {
+    "id": "mygov-manipur",
+    "name": "MyGov Manipur",
+    "category": "Government",
+    "description": "Digital citizen engagement materials, community infographics, and social media designs.",
+    "logo": "/images/clients/mygov-manipur.png"
+  },
+  {
+    "id": "btr-gov",
+    "name": "Government of BTR",
+    "category": "Government",
+    "description": "Official regional administrative visual identity, stationery assets, and event logos.",
+    "logo": "/images/clients/btr.png"
+  },
+  {
+    "id": "gmc",
+    "name": "GMC (Guwahati Municipal Corporation)",
+    "category": "Government",
+    "description": "Urban cleanliness infographics, public notices, and civic awareness media design.",
+    "logo": "/images/clients/gmc.png"
+  },
+  {
+    "id": "irrigation-dept",
+    "name": "Department of Irrigation",
+    "category": "Government",
+    "description": "Official department reports formatting, scheme banners, and illustration infographics.",
+    "logo": "/images/clients/irrigation.png"
+  },
+  {
+    "id": "assam-police",
+    "name": "Assam Police",
+    "category": "Government",
+    "description": "High-impact cyber crime awareness campaigns, traffic safety visuals, and video edits.",
+    "logo": "/images/clients/assam-police.png"
+  },
+  {
+    "id": "meghalaya-police",
+    "name": "Meghalaya Police",
+    "category": "Government",
+    "description": "Digital public announcements templates and graphic media formatting guidelines.",
+    "logo": "/images/clients/meghalaya-police.png"
+  },
+  {
+    "id": "assam-olympic",
+    "name": "Assam Olympic Association",
+    "category": "Sports",
+    "description": "Official branding for state sports events, player recognition banners, and social posts.",
+    "logo": "/images/clients/assam-olympic.png"
+  },
+  {
+    "id": "assam-karate",
+    "name": "Assam Karate Association",
+    "category": "Sports",
+    "description": "Annual state championship visual themes, stage vinyl backdrop layouts, and championship medals.",
+    "logo": "/images/clients/assam-karate.png"
+  },
+  {
+    "id": "karate-association-india",
+    "name": "Karate Association of India",
+    "category": "Sports",
+    "description": "National-level promotional brochures and social media design packages.",
+    "logo": "/images/clients/kai.png"
+  },
+  {
+    "id": "durand-cup",
+    "name": "Durand Cup",
+    "category": "Sports",
+    "description": "Stadium LED advertising designs, match graphics, scoreboard overlays, and promotional reels.",
+    "logo": "/images/clients/durand-cup.png"
+  },
+  {
+    "id": "bimal-group",
+    "name": "Bimal Group",
+    "category": "Corporate",
+    "description": "Corporate stationery, digital banners, marketing campaigns design, and catalogs.",
+    "logo": "/images/clients/bimal.png"
+  },
+  {
+    "id": "ustm",
+    "name": "USTM (University of Science and Technology, Meghalaya)",
+    "category": "Education",
+    "description": "Admission campaigns, department brochures, technological fest banners, and campus video ads.",
+    "logo": "/images/clients/ustm.png"
+  },
+  {
+    "id": "apollo-clinic",
+    "name": "Apollo Clinic",
+    "category": "Corporate",
+    "description": "Local health camp flyers, brochures, clinic signage, and social media health guidelines templates.",
+    "logo": "/images/clients/apollo.png"
+  },
+  {
+    "id": "asdm",
+    "name": "ASDM (Assam Skill Development Mission)",
+    "category": "Government",
+    "description": "Youth skill development campaign flyers, program schedules, and official booklets design.",
+    "logo": "/images/clients/asdm.png"
+  }
+]

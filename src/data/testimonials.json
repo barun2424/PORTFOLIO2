@@ -1,0 +1,52 @@
+[
+  {
+    "id": "t1",
+    "name": "Public Relations Director",
+    "designation": "Assam Police Headquarters",
+    "company": "Assam Police",
+    "rating": 5,
+    "review": "Working with Barun was a game-changer for our public safety campaigns. He turned dry advisory briefs into highly interactive and shareable motion graphics that resonated immediately with the public.",
+    "category": "Government",
+    "projectSlug": "assam-police-campaign"
+  },
+  {
+    "id": "t2",
+    "name": "Media Lead",
+    "designation": "Durand Cup Organizing Committee",
+    "company": "Durand Cup",
+    "rating": 5,
+    "review": "The visual energy Barun brought to our broadcast package was outstanding. The stadium LED animations and real-time scoreboards looked highly professional on television and on site. Fast turnaround and attention to detail.",
+    "category": "Sports",
+    "projectSlug": "durand-cup-branding"
+  },
+  {
+    "id": "t3",
+    "name": "General Secretary",
+    "designation": "State Tournament Committee",
+    "company": "Assam Karate Association",
+    "rating": 5,
+    "review": "From vinyl backdrops and entrance arches to participant medals, the design consistency was perfect. It elevated the entire aesthetic of the championship and stood out in local news photos.",
+    "category": "Sports",
+    "projectSlug": "assam-karate-championship"
+  },
+  {
+    "id": "t4",
+    "name": "Publicity Officer",
+    "designation": "Administration Dept",
+    "company": "Government of BTR",
+    "rating": 5,
+    "review": "Our official administrative crest and visual stationery guidelines represent our heritage with dignity. Barun guided our team through the feedback cycles with patience and premium design insight.",
+    "category": "Government",
+    "projectSlug": "government-btr-identity"
+  },
+  {
+    "id": "t5",
+    "name": "Director of Marketing",
+    "designation": "Admissions Cell",
+    "company": "USTM",
+    "rating": 5,
+    "review": "Barun designed templates for our annual admission campaigns that significantly improved our digital ad click-through rates. His blend of clean typography and vibrant academic visuals works wonderfully.",
+    "category": "Education",
+    "projectSlug": "ustm-branding"
+  }
+]

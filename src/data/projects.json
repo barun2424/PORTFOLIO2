@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "ustm-branding",
+    "title": "USTM University Creative Campaign",
+    "category": "Social Media",
+    "client": "University of Science and Technology, Meghalaya",
+    "year": "2023",
+    "deliverables": [
+      "Admission Campaign Identity",
+      "Digital Ads Banner System",
+      "Motion Graphics",
+      "Flyer Layouts"
+    ],
+    "overview": "Visual campaigns designed to promote university admissions, college activities, and technological events across digital advertising channels.",
+    "challenge": "Educational advertising can easily look generic. The design needed to stand out on social media feeds and appeal directly to students interested in science and research.",
+    "strategy": "We created clean, high-tech card layouts, integrating vibrant blue and green gradients, geometric framing elements, and real student imagery, paired with bold typography to highlight enrollment benefits.",
+    "process": [
+      {
+        "step": "Template Framework",
+        "description": "Creating reusable templates for various academic departments."
+      },
+      {
+        "step": "Campaign Video",
+        "description": "Animating key course details and facilities."
+      }
+    ],
+    "results": "Achieved a 35% increase in online inquiries through targeted Facebook and Instagram ad layouts.",
+    "image": "/images/project-ustm.jpg",
+    "images": [
+      "/images/project-ustm.jpg",
+      "/images/project-placeholder.jpg"
+    ],
+    "featured": false
+  }
+]

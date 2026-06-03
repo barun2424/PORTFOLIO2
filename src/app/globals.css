@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Default Theme: Dark Mode (Awwwards Style) */
+  --background: #0A0A0A;
+  --foreground: #FFFFFF;
+  --surface: #121212;
+  --surface-hover: #1A1A1A;
+  --accent: #1E1E1E;
+  --primary: #00E676;
+  --primary-rgb: 0, 230, 118;
+  --primary-hover: #00C853;
+  --muted: #8E8E93;
+  --border: #222222;
+  
+  --glass-bg: rgba(18, 18, 18, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Light Theme Overrides */
+.light {
+  --background: #F4F4F7;
+  --foreground: #0A0A0A;
+  --surface: #FFFFFF;
+  --surface-hover: #F8F8FA;
+  --accent: #E8E8ED;
+  --primary: #00E676;
+  --primary-rgb: 0, 230, 118;
+  --primary-hover: #00C853;
+  --muted: #62626A;
+  --border: #E2E2E6;
+  
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+}
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-heading: 'Syne', sans-serif;
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-accent-custom: var(--accent);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  
+  --shadow-glass: var(--card-shadow);
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Outfit', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Custom Premium Utilities */
+
+/* Glassmorphism card */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--card-shadow);
+}
+
+.glass-navbar {
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.light .glass-navbar {
+  background: rgba(244, 244, 247, 0.75);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+/* Green glow highlights */
+.glow-primary {
+  box-shadow: 0 0 20px rgba(0, 230, 118, 0.25);
+}
+
+.glow-primary-hover:hover {
+  box-shadow: 0 0 30px rgba(0, 230, 118, 0.45);
+}
+
+/* Text glow */
+.text-glow-primary {
+  text-shadow: 0 0 10px rgba(0, 230, 118, 0.3);
+}
+
+/* Hide scrollbars but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Gradient background shapes */
+.bg-gradient-mesh {
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(0, 230, 118, 0.05) 0px, transparent 50%),
+    radial-gradient(at 90% 80%, rgba(0, 230, 118, 0.03) 0px, transparent 50%),
+    radial-gradient(at 50% 50%, rgba(30, 30, 30, 0.1) 0px, transparent 60%);
+}
+
+.light .bg-gradient-mesh {
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(0, 230, 118, 0.03) 0px, transparent 50%),
+    radial-gradient(at 90% 80%, rgba(0, 230, 118, 0.02) 0px, transparent 50%);
+}
+
+/* Custom animations */
+@keyframes client-ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: client-ticker 40s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes neon-glow-loop {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(0, 230, 118, 0.4), 0 0 20px rgba(0, 230, 118, 0.1);
+  }
+  50% {
+    text-shadow: 0 0 25px rgba(0, 230, 118, 0.95), 0 0 45px rgba(0, 230, 118, 0.5), 0 0 60px rgba(0, 230, 118, 0.2);
+  }
+}
+
+.animate-neon-loop {
+  display: inline-block;
+  animation: neon-glow-loop 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Relax letter spacing globally for Syne heading font elements to prevent overlap */
+.font-heading {
+  letter-spacing: 0.015em;
+}
+
+.font-heading.tracking-tight {
+  letter-spacing: -0.005em; /* Relax default -0.025em tight tracking for Syne */
+}
+
+.font-heading.tracking-tighter {
+  letter-spacing: -0.01em; /* Relax default -0.05em tight tracking for Syne */
+}
+
+

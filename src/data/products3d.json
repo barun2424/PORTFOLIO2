@@ -1,0 +1,47 @@
+[
+  {
+    "id": "prod-1",
+    "slug": "low-poly-geometric-planter",
+    "title": "Low-Poly Geometric Planter",
+    "description": "A beautiful low-poly succulent planter printed in eco-friendly PLA. Specially designed with clean drainage lines and structured wall thickness for optimal root health.",
+    "price": 499,
+    "quantity": 15,
+    "deliveryTime": "3-5 business days",
+    "image": "/images/geometric-planter.jpg",
+    "images": [
+      "/images/geometric-planter.jpg",
+      "/images/cable-organizer.jpg",
+      "/images/headset-stand.jpg"
+    ],
+    "material": "PLA Tough (FDM)"
+  },
+  {
+    "id": "prod-2",
+    "slug": "cyberpunk-desk-cable-organizer",
+    "title": "Cyberpunk Desk Cable Organizer",
+    "description": "Streamline your desktop setups with this futuristic, heavy-duty cable management organizer. Features magnetic alignment guide paths and robust clips.",
+    "price": 799,
+    "quantity": 8,
+    "deliveryTime": "2-4 business days",
+    "image": "/images/cable-organizer.jpg",
+    "images": [
+      "/images/cable-organizer.jpg",
+      "/images/headset-stand.jpg"
+    ],
+    "material": "PETG Durable (FDM)"
+  },
+  {
+    "id": "prod-3",
+    "slug": "tactile-mechanical-headset-stand",
+    "title": "Tactile Mechanical Headset Stand",
+    "description": "An industrial, structural headphones mount showcasing beautiful mechanical gears and crossbar styling. Designed to fit any professional gaming or audio setup.",
+    "price": 1499,
+    "quantity": 5,
+    "deliveryTime": "4-6 business days",
+    "image": "/images/headset-stand.jpg",
+    "images": [
+      "/images/headset-stand.jpg"
+    ],
+    "material": "ABS Tough (FDM)"
+  }
+]

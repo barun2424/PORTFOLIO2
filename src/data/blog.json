@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "future-of-ai-video-production",
+    "title": "The Future of AI in Video Production: A Creative Revolution",
+    "category": "AI Video Generation",
+    "publishDate": "May 25, 2026",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Barun Bordoloi",
+      "avatar": "/images/author-barun.jpg",
+      "role": "Founder & Creative Director"
+    },
+    "tags": ["AI Video", "Generative AI", "Motion Graphics", "Midjourney"],
+    "summary": "How artificial intelligence is breaking traditional video production barriers, allowing creators to turn written concepts into photorealistic cinematic sequences.",
+    "content": "Artificial Intelligence is no longer just a futuristic concept; it is actively rewriting the rules of video editing and motion graphics. As creative directors and animators, we are witnessing a paradigm shift. Where once a single scene required massive sets, camera crews, and weeks of rendering, it now takes precise prompts and fine-tuned generative networks.\n\n### The Shift in Creative Control\n\nTraditional video pipelines are linear: script, storyboard, shoot, edit, render. Generative AI introduces an iterative, prompt-driven loop. A designer can now output a dozen highly stylistic concepts within minutes. Tools like Midjourney, Stable Diffusion, and Sora allow creators to iterate on art direction, lighting, and composition at the speed of thought.\n\n### Combining Human Intent with Generative Power\n\nAI is not replacing the artist; it is empowering them. In our recent creative campaigns, we used AI to generate complex environment assets and cinematic video loops. However, the true magic occurs in post-production. Adjusting color spaces, manual frame cleaning, compositing, and synching detailed sound effects are where human taste shines.\n\n### Practical Tips for Creators Starting in AI Video\n\n1. **Focus on Prompt Engineering**: Be highly descriptive about camera lenses, aperture, lighting angles, and cinematic styles rather than generic descriptors like 'epic video'.\n2. **Master Image-to-Video**: Start by generating a perfect keyframe image in Midjourney, then feed it into animation engines like Luma or Runway. This guarantees far better style consistency than direct text-to-video generation.\n3. **Upscale and Polish**: Use video upscalers (like Topaz Video AI) to clean noise and sharpen details before importing clips into Premiere Pro or After Effects.\n\nAs tools advance, the bar for visual excellence will rise. The creators who stand out will not be those who just click 'generate', but those who integrate these tools with traditional design principles and human storytelling.",
+    "relatedSlugs": ["demystifying-broadcast-motion-graphics", "designing-for-the-public-government-branding"]
+  },
+  {
+    "slug": "traditional-brand-identity-still-rules",
+    "title": "Why Traditional Brand Identity Still Rules in a Digital World",
+    "category": "Branding",
+    "publishDate": "May 12, 2026",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Barun Bordoloi",
+      "avatar": "/images/author-barun.jpg",
+      "role": "Founder & Creative Director"
+    },
+    "tags": ["Branding", "Logo Design", "Visual Identity", "Marketing"],
+    "summary": "In an era of fleeting social feeds and automated graphics, a solid, strategically-backed visual identity is your brand's ultimate anchor.",
+    "content": "Every day, users scroll past thousands of banner designs, posts, and ads. In this ocean of digital noise, how does a business stay memorable? The answer doesn't lie in chasing viral trends, but in a robust, traditional brand foundation. A well-designed logo, a deliberate typographic scale, and a strategic color system are the true anchors of business identity.\n\n### Beyond the Logo\n\nMany business owners mistake a logo for a brand. A logo is simply the signature. A complete visual identity, however, is the entire handwriting. It includes:\n\n* **Typography Hierarchy**: Setting specific font weights to establish instant readability and tone.\n* **Color Psychology**: Using colors that evoke the desired psychological responses (e.g., `#00E676` green for modern energy, growth, and tech authority).\n* **Grid Layout Systems**: Ensuring consistent margins across website UI, print posters, and corporate letterheads.\n\n### The ROI of Consistency\n\nWhen a customer sees the same color, font, and graphic style on Instagram, on a billboard, and on your website product, it breeds familiarity. Familiarity builds trust, and trust drives conversions. If your digital channels look like they were designed by five different people with no unifying guide, you communicate amateurism and disorganization.\n\n### Balancing Modern Trends with Timeless Principles\n\nWhile flat design, glassmorphism, and bold layouts are popular, your brand should never sacrifice readability. A great identity system works in black-and-white, looks clean when printed on a tiny business card, and remains recognizable when scaled on a stadium screen. Prioritize simplicity. A simple, strategic concept will always outlast a complex, trend-chasing visual decoration.",
+    "relatedSlugs": ["designing-for-the-public-government-branding"]
+  },
+  {
+    "slug": "demystifying-broadcast-motion-graphics",
+    "title": "Demystifying Broadcast Motion Graphics: Behind the Screens",
+    "category": "Broadcasting",
+    "publishDate": "April 28, 2026",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Barun Bordoloi",
+      "avatar": "/images/author-barun.jpg",
+      "role": "Founder & Creative Director"
+    },
+    "tags": ["Broadcasting", "Television Graphics", "After Effects", "vMix"],
+    "summary": "An insider look at creating graphics packages for live sports broadcasts and television news networks, where safety zones and timing are critical.",
+    "content": "Designing graphics for television broadcast and live streams is vastly different from creating web layout graphics or social media posts. In broadcasting, design meets technical engineering. Every pixel must comply with television safe margins, aspect ratios, and color range parameters to ensure seamless transmission.\n\n### The Anatomy of a Broadcast Package\n\nA full television broadcast identity package is highly structured. It consists of multiple moving parts:\n\n* **L-Band & Tickers**: The frame overlays that border news shows, allowing live text updates.\n* **Lower Thirds**: Text overlays that display nameplates, location details, and breaking headlines.\n* **Wipes & Transitions**: Kinetic animations (usually with transparency) that cover camera cuts.\n* **Scoreboards**: Real-time interactive tables showing player stats, scores, and timers.\n\n### Designing for Live Action\n\nUnlike pre-rendered animations, live broadcast graphics must adapt dynamically. In sports broadcasting (like the Durand Cup), scoreboard graphics must load data in real-time. This means graphics are saved as transparent overlays, often using HTML5 or dedicated vMix scripts. Designing with clean bounding boxes, legibility under bright lighting, and minimal visual noise is essential.\n\n### Technical Standards to Remember\n\n1. **Respect Action & Title Safe Margins**: Keep all critical text elements within the inner 90% boundary of the screen to prevent crop-offs on old television sets.\n2. **Use Broadcast-Safe Colors**: Pure whites (`#FFFFFF`) and extreme highlights can bleed or cause issues in analog and digital TV systems. Compress highlights and shadows to broadcast standards.\n3. **Alpha Channel Management**: Export templates using lightweight, transparent codecs like ProRes 4444 (MOV) or WebM to avoid performance lag on live streaming rigs.",
+    "relatedSlugs": ["future-of-ai-video-production"]
+  },
+  {
+    "slug": "designing-for-the-public-government-branding",
+    "title": "Designing for the Public: The Challenges of Government Branding Campaigns",
+    "category": "Government Communications",
+    "publishDate": "April 05, 2026",
+    "readTime": "8 min read",
+    "author": {
+      "name": "Barun Bordoloi",
+      "avatar": "/images/author-barun.jpg",
+      "role": "Founder & Creative Director"
+    },
+    "tags": ["Government branding", "Assam Police", "Infographics", "Social Media Campaign"],
+    "summary": "Unpacking the unique challenges of designing public awareness media for government bodies, municipal agencies, and law enforcement.",
+    "content": "Branding a startup or a tech product is about appealing to a niche. Branding a government body or public safety department (like the Assam Police or municipal corporations) is about appealing to everyone—from senior citizens in rural areas to tech-savvy youth in major cities. This requires an approach centered on accessibility, clarity, and authority.\n\n### The Trust Deficit\n\nPublic notices are frequently ignored because they look dry, text-heavy, and bureaucratic. When we designed safety campaigns for Assam Police, our primary goal was to humanize the message. We shifted the visual tone from 'authoritarian regulations' to 'helpful community support'.\n\n### Designing for Accessibility\n\n* **Multi-Lingual Grid Layouts**: Designs must support multiple language translations (English, Assamese, Hindi) without breaking the alignment or overlapping lines.\n* **Clear Typography**: Avoid decorative script or overly thin fonts. Bold, highly legible sans-serif typefaces are essential for readability.\n* **Iconography Over Words**: A simple visual symbol (e.g., a locked phone icon) communicates security faster than a paragraph of warning text.\n\n### Reaching the Youth\n\nTo make safety guidelines shareable, we animated infographics with micro-narratives, humor, and cultural references, maintaining authority while showing that the department is modern and approachable. The result? High retweets, positive community discussions, and actual behavioral change.\n\nGovernment design isn't about artistic decoration; it is a vital tool for public safety, civic education, and community engagement. By applying modern design principles to public assets, we create a more informed and connected society.",
+    "relatedSlugs": ["traditional-brand-identity-still-rules"]
+  }
+]

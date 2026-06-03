@@ -1,0 +1,393 @@
+[
+  {
+    "slug": "branding",
+    "title": "Branding & Visual Identity",
+    "shortDescription": "Crafting premium brand strategies, visual identities, and design guidelines that resonate and build trust.",
+    "description": "Establish a powerful and cohesive brand identity that sets your business apart. We design memorable visual systems, define brand voices, and create guidelines to ensure consistency across all media channels, helping you build lasting authority.",
+    "price": "₹5,000",
+    "priceDetail": "Visual Identity Package starting at ₹5,000",
+    "deliverables": [
+      "Brand Strategy & Positioning Workshop",
+      "Visual Identity Suite (Typography, Color Palette)",
+      "Style Guide & Brand Guidelines Document",
+      "Corporate Stationery Designs (Business Cards, Letterheads)",
+      "Social Media Identity Assets"
+    ],
+    "process": [
+      { "title": "Discovery & Research", "description": "Analyzing your industry, target audience, and business goals." },
+      { "title": "Concept Design", "description": "Creating distinct moodboards and design directions." },
+      { "title": "Refinement", "description": "Polishing the selected identity based on details and typography." },
+      { "title": "Brand Guidelines", "description": "Compiling assets and rules for seamless deployment." }
+    ],
+    "faq": [
+      { "question": "What is included in the Visual Identity Package?", "answer": "It includes logo usage guidelines, a typography hierarchy, a curated color scheme, stationery design templates, and basic social media cover layouts." },
+      { "question": "How long does a complete branding project take?", "answer": "Typically, a complete branding identity takes between 2 to 4 weeks depending on iterations and scope." }
+    ]
+  },
+  {
+    "slug": "logo-design",
+    "title": "Logo Design",
+    "shortDescription": "Designing iconic, simple, and timeless logos that instantly identify your brand.",
+    "description": "A logo is the cornerstone of your brand identity. We craft bespoke, modern, and memorable logos that represent your brand's core values, leaving a lasting impression on your audience.",
+    "price": "₹3,000",
+    "priceDetail": "Flat rate of ₹3,000",
+    "deliverables": [
+      "3-4 Unique Logo Design Concepts",
+      "High-Resolution Vector Files (AI, SVG, PDF, EPS)",
+      "Web-ready Raster Files (PNG, JPG)",
+      "Monochrome and Reverse Color Versions",
+      "Logo Usage Guidelines"
+    ],
+    "process": [
+      { "title": "Sketching & Ideation", "description": "Generating concepts based on creative briefs." },
+      { "title": "Vector Design", "description": "Digitizing and refining the strongest ideas." },
+      { "title": "Presentation", "description": "Reviewing concepts with real-world mockups." },
+      { "title": "Final Handover", "description": "Delivering production-ready logo bundles." }
+    ],
+    "faq": [
+      { "question": "Do I own the copyrights to the logo?", "answer": "Yes, once final payment is processed, full ownership copyrights are transferred to you." }
+    ]
+  },
+  {
+    "slug": "logo-motion-design",
+    "title": "Logo Motion Design",
+    "shortDescription": "Breathing life into logos with premium, dynamic motion graphics and logo reveals.",
+    "description": "Capture attention instantly on video, social media, and presentations. We turn static vector logos into elegant, energetic, or futuristic animations that fit your brand voice perfectly.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000",
+    "deliverables": [
+      "Custom 2D/3D Logo Animation",
+      "Multiple format outputs (MP4, MOV, transparent WebM)",
+      "Sound Design & Audio Effects",
+      "GIF Version for Email Signatures"
+    ],
+    "process": [
+      { "title": "Storyboard Setup", "description": "Planning out the visual flow and timing of the reveal." },
+      { "title": "Animation", "description": "Applying fluid motion, pacing, and easing." },
+      { "title": "Sound Design", "description": "Synching custom audio effects to matching visual beats." }
+    ],
+    "faq": [
+      { "question": "Can I use the animated logo on my website?", "answer": "Yes, we provide lightweight web-friendly formats like WebM and Lottie JSON upon request." }
+    ]
+  },
+  {
+    "slug": "website-design",
+    "title": "Website Design",
+    "shortDescription": "Designing high-converting, premium, modern, and fully responsive website interfaces.",
+    "description": "Your website is your digital storefront. We design premium web layouts that blend visual storytelling with exceptional usability, ensuring your site looks gorgeous on any device.",
+    "price": "₹5,000 - ₹15,000",
+    "priceDetail": "Landing pages start at ₹5,000, Portfolio sites at ₹8,000, and Business sites at ₹15,000.",
+    "deliverables": [
+      "Figma UI/UX Mockups & Interactive Prototypes",
+      "Mobile, Tablet, and Desktop layouts",
+      "Asset Exports (optimized SVG/PNG)",
+      "Design System & Typography guidelines"
+    ],
+    "process": [
+      { "title": "Wireframing", "description": "Structuring layout and user navigation flows." },
+      { "title": "Visual Design UI", "description": "Creating look-and-feel styles, animations, and elements." },
+      { "title": "Prototype", "description": "Connecting pages to show interactivity and transitions." }
+    ],
+    "faq": [
+      { "question": "Does this include website development?", "answer": "This pricing covers custom design in Figma. Full Next.js/Tailwind development is quoted separately." }
+    ]
+  },
+  {
+    "slug": "uiux-design",
+    "title": "UI/UX Design",
+    "shortDescription": "Creating user-centric digital product interfaces and seamless user experiences.",
+    "description": "Deliver intuitive experiences that make users happy. We focus on wireframing, high-fidelity UI design, user testing, and interactive prototyping for complex web systems and mobile applications.",
+    "price": "₹10,000",
+    "priceDetail": "Starting at ₹10,000",
+    "deliverables": [
+      "UX Journey Map & User Persona Analysis",
+      "Wireframes and Interactive Lo-Fi Prototypes",
+      "High-Fidelity UI Screens in Figma",
+      "Complete Figma Design System and Component Libraries"
+    ],
+    "process": [
+      { "title": "User Research", "description": "Understanding user pain-points and goals." },
+      { "title": "UX Wireframing", "description": "Creating logical screen layouts." },
+      { "title": "UI Styling", "description": "Applying visual grids, colors, and iconography." }
+    ],
+    "faq": [
+      { "question": "Do you design for iOS and Android?", "answer": "Yes, we design interfaces that follow Apple Human Interface Guidelines and Google Material Design rules." }
+    ]
+  },
+  {
+    "slug": "mobile-app-design",
+    "title": "Mobile App Design",
+    "shortDescription": "Designing stunning and easy-to-use mobile application interfaces.",
+    "description": "Transform your mobile app idea into a visual masterpiece. We build detailed mobile layouts focusing on touch targets, finger reachability, readable typography, and modern dark-mode interfaces.",
+    "price": "₹12,000",
+    "priceDetail": "Starting at ₹12,000",
+    "deliverables": [
+      "Full app UI screen layouts",
+      "Interactive flow prototype in Figma",
+      "Developer handoff files with exportable assets"
+    ],
+    "process": [
+      { "title": "User Flow Mapping", "description": "Determining screen progression paths." },
+      { "title": "UI Design Grid", "description": "Applying mobile-first grids and components." },
+      { "title": "Handoff Setup", "description": "Formatting layers for developers." }
+    ],
+    "faq": [
+      { "question": "How many revisions do you offer?", "answer": "We offer up to 3 major revision rounds during the UI wireframe and styling steps." }
+    ]
+  },
+  {
+    "slug": "motion-graphics",
+    "title": "Motion Graphics",
+    "shortDescription": "Creating high-impact animated explainer videos, ads, and visual content.",
+    "description": "Engage your viewers with high-end animations. We combine graphic design, vector assets, and typography with smooth, complex keyframing to tell stories, advertise services, and explain ideas.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000",
+    "deliverables": [
+      "Full HD 1080p / 4K Motion Graphic Video",
+      "Professional Voiceover & Background Music Licensing",
+      "Storyboards & Vector Assets Pack"
+    ],
+    "process": [
+      { "title": "Script & Storyboard", "description": "Drafting the flow and styling of the scenes." },
+      { "title": "Illustrations", "description": "Designing customized characters and environments." },
+      { "title": "Animation Setup", "description": "Animating characters, scenes, and transitions." }
+    ],
+    "faq": [
+      { "question": "Do you handle voiceovers?", "answer": "Yes, we can hire professional voice talent in English, Hindi, or Assamese as part of the package." }
+    ]
+  },
+  {
+    "slug": "video-editing",
+    "title": "Video Editing",
+    "shortDescription": "Polishing corporate videos, social reels, documentaries, and events.",
+    "description": "Turn raw footage into professional, high-retention video stories. We handle color grading, audio cleaning, subtitle animations, B-roll transitions, and rhythmic pacing for any channel.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000",
+    "deliverables": [
+      "Polished video edit (reels, YouTube, or corporate format)",
+      "Color Correction & Grading",
+      "Audio enhancement & sound design",
+      "Subtitles & graphic overlays"
+    ],
+    "process": [
+      { "title": "Assembly Cut", "description": "Trimming raw footage and sorting core takes." },
+      { "title": "Rough Cut", "description": "Syncing audio and placing secondary footage." },
+      { "title": "Finishing", "description": "Color grading, sound mixing, and text overlays." }
+    ],
+    "faq": [
+      { "question": "What software do you edit in?", "answer": "We primarily edit in Adobe Premiere Pro and After Effects for advanced motion additions." }
+    ]
+  },
+  {
+    "slug": "ai-video-generation",
+    "title": "AI Video Generation",
+    "shortDescription": "Producing cinematic and creative video content using modern AI models.",
+    "description": "Push the limits of digital video production. Using advanced generative AI networks, we create futuristic concepts, abstract visuals, and stunning cinematic loops that would otherwise be impossible to film.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000",
+    "deliverables": [
+      "AI Generated Video Sequences (up to 4K)",
+      "Prompt engineering assets",
+      "Post-processed editing, cleaning, and upscaling"
+    ],
+    "process": [
+      { "title": "Prompt Engineering", "description": "Crafting target directives for high-fidelity frames." },
+      { "title": "Generation & Selection", "description": "Running generative loops and selecting premium scenes." },
+      { "title": "Upscaling & Post-Edit", "description": "Smoothing frames and compiling final clips." }
+    ],
+    "faq": [
+      { "question": "What models do you use?", "answer": "We use cutting-edge tools including Runway, Sora, Luma, and custom Stable Diffusion structures." }
+    ]
+  },
+  {
+    "slug": "ai-image-generation",
+    "title": "AI Image Generation",
+    "shortDescription": "Generating high-end concept art, realistic illustrations, and designs with AI.",
+    "description": "Unlock infinite imagination. We write complex prompting parameters and run custom fine-tuned models to generate hyper-realistic photos, stylized paintings, or graphic illustrations for marketing campaigns and creative mockups.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000",
+    "deliverables": [
+      "High-Resolution Generated Images",
+      "Upscaled print-ready formats (PNG, TIFF)",
+      "Prompt recipes & seed details"
+    ],
+    "process": [
+      { "title": "Prompt Crafting", "description": "Structuring instructions, styles, and negative tags." },
+      { "title": "Iterative Upscaling", "description": "Enhancing details, resolution, and faces." },
+      { "title": "Photoshop Cleanup", "description": "Fixing lighting, shadows, and anatomical artifacts manually." }
+    ],
+    "faq": [
+      { "question": "Can I use these images for commercial advertising?", "answer": "Yes, we clean and edit generations to ensure they are safe for commercial branding use." }
+    ]
+  },
+  {
+    "slug": "ai-content-creation",
+    "title": "AI Content Creation",
+    "shortDescription": "Streamlining social campaigns and marketing copies using AI integrations.",
+    "description": "Scale up your content engine. We integrate Large Language Models and automation tools to generate marketing copy, social media calendars, and visual assets, maintaining high brand relevance with rapid speed.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000",
+    "deliverables": [
+      "AI Copywriting templates",
+      "Automated prompt chains",
+      "Social media post drafts and visuals"
+    ],
+    "process": [
+      { "title": "Style Guide Setup", "description": "Defining your brand persona for the language models." },
+      { "title": "Asset Setup", "description": "Creating prompts and text templates." }
+    ],
+    "faq": [
+      { "question": "Do you edit the text manually?", "answer": "Absolutely, all AI copy is reviewed and edited by hand to guarantee human warmth, correct grammar, and brand relevance." }
+    ]
+  },
+  {
+    "slug": "ar-filters",
+    "title": "AR Filters",
+    "shortDescription": "Developing interactive Augmented Reality lenses for Instagram & Facebook.",
+    "description": "Boost user engagement and brand sharing. We develop custom face trackers, 3D overlays, interactive games, and beautification filters for Meta platforms using Spark AR.",
+    "price": "₹5,000",
+    "priceDetail": "Starting at ₹5,000",
+    "deliverables": [
+      "Spark AR / Lens Studio project file",
+      "Icon/thumbnail design for the filter",
+      "Filter publishing assistance to Instagram/Facebook"
+    ],
+    "process": [
+      { "title": "3D Asset Design", "description": "Modeling elements for AR overlay." },
+      { "title": "Spark AR Scripting", "description": "Setting up tracking, shaders, and patches." },
+      { "title": "Publishing", "description": "Uploading to Spark AR Hub for review." }
+    ],
+    "faq": [
+      { "question": "How long does Instagram take to approve a filter?", "answer": "Usually, Meta reviews and approves filters within 24 to 48 hours." }
+    ]
+  },
+  {
+    "slug": "3d-modeling",
+    "title": "3D Modeling",
+    "shortDescription": "Designing high-precision 3D characters, products, and environment assets.",
+    "description": "Build high-quality assets for games, animations, printing, and product designs. We create clean topology mesh geometries in Blender and Cinema 4D tailored for your end application.",
+    "price": "₹10,000",
+    "priceDetail": "Starting at ₹10,000 for complex character models; basic product modeling is lower.",
+    "deliverables": [
+      "3D Model File (OBJ, FBX, BLEND, STL)",
+      "Optimized topology and UV layout maps",
+      "Basic textures and material setups"
+    ],
+    "process": [
+      { "title": "Blockout", "description": "Establishing general shapes and scale ratios." },
+      { "title": "Detail Modeling", "description": "Polishing features and bevels." },
+      { "title": "Retopology", "description": "Creating clean, light meshes ready for rigging." }
+    ],
+    "faq": [
+      { "question": "Do you prepare files for 3D printing?", "answer": "Yes, we can export solid watertight STL/OBJ meshes optimized for slicers." }
+    ]
+  },
+  {
+    "slug": "3d-rendering",
+    "title": "3D Rendering & Visualization",
+    "shortDescription": "Creating photorealistic 3D product shots and architectural renders.",
+    "description": "Present your products and environments before they are built. We set up realistic lighting, high-fidelity materials, and camera perspectives to render stunning studio images for web and print campaigns.",
+    "price": "₹5,000",
+    "priceDetail": "Starting at ₹5,000 per render view",
+    "deliverables": [
+      "High-Resolution 4K Renders (PNG, JPG)",
+      "Multiple lighting angle exports",
+      "Photoshop post-processing enhancements"
+    ],
+    "process": [
+      { "title": "Material Setup", "description": "Applying shaders (glass, metal, leather) to meshes." },
+      { "title": "Studio Lighting", "description": "Configuring realistic HDRIs, softboxes, and spotlights." },
+      { "title": "Post-Processing", "description": "Color grading and adjusting contrast in Photoshop." }
+    ],
+    "faq": [
+      { "question": "Can you render transparent backgrounds?", "answer": "Yes, we export studio product shots on transparent PNG backgrounds for easy web styling." }
+    ]
+  },
+  {
+    "slug": "event-branding",
+    "title": "Event Branding",
+    "shortDescription": "Designing comprehensive graphics and visual assets for major public and sports events.",
+    "description": "Bring physical events to life. From outdoor hoardings and main stage backdrops to promotional flyers and ID passes, we design cohesive, high-impact branding packages that look incredible on-site and in photographs.",
+    "price": "₹10,000 - ₹15,000",
+    "priceDetail": "Packages range from ₹10,000 to ₹15,000",
+    "deliverables": [
+      "Stage Backdrop & LED Wall Screen graphic designs",
+      "Physical Banners, Standees, and Entrance Arch vector layouts",
+      "VIP Passes, Badges, and Event Stationery templates",
+      "Social Media promo creatives"
+    ],
+    "process": [
+      { "title": "Visual Theme", "description": "Drafting key event banners and color motifs." },
+      { "title": "Sizing & Ratios", "description": "Formatting files to exact printer requirements." },
+      { "title": "Production Handoff", "description": "Sending CMYK print-ready files." }
+    ],
+    "faq": [
+      { "question": "Do you print the banners?", "answer": "No, we provide the print-ready files in exact sizes. You can send them to any local printing press." }
+    ]
+  },
+  {
+    "slug": "store-branding",
+    "title": "Store & Retail Branding",
+    "shortDescription": "Designing impactful outdoor signage, wall branding, and indoor store visuals.",
+    "description": "Establish a striking retail presence. We design outdoor signage, 3D acrylic nameplates, interior wall graphics, posters, and customer path visuals that enhance the store experience.",
+    "price": "₹10,000 - ₹15,000",
+    "priceDetail": "Packages range from ₹10,000 to ₹15,000",
+    "deliverables": [
+      "Front Signage Design (LED/Glow Signboard)",
+      "Acrylic 3D Logo wall mockups",
+      "Indoor branding posters, flyers, and menu boards",
+      "Window decals and glass branding layouts"
+    ],
+    "process": [
+      { "title": "Measurement Check", "description": "Verifying dimensions and perspective drawings." },
+      { "title": "Graphics Layout", "description": "Positioning logos and icons for maximum legibility." }
+    ],
+    "faq": [
+      { "question": "Do you design signboards with LED lighting specifications?", "answer": "Yes, we specify standard print structures, acrylic thickness guidelines, and lighting placement guides for fabricators." }
+    ]
+  },
+  {
+    "slug": "broadcasting-media-production",
+    "title": "Broadcasting & Media Production",
+    "shortDescription": "Designing premium television graphics, sports overlays, and event motion graphics.",
+    "description": "Elevate broadcast media quality. We build premium, comprehensive broadcast graphics packages, television overlays, sports scoreboard graphics, live event screen assets, and government campaign videos designed to look professional on television and live streaming platforms.",
+    "price": "₹3,000",
+    "priceDetail": "Starting at ₹3,000 for specific templates, custom broadcast packages quoted on request",
+    "deliverables": [
+      "Broadcast Motion Graphic Packages (Lower thirds, Transitions, Intro/Outro)",
+      "Television news overlays & ticker templates",
+      "Sports live scoreboard graphics and match visual layouts",
+      "High-Impact Government & Corporate awareness videos"
+    ],
+    "process": [
+      { "title": "Broadcast Specs Check", "description": "Ensuring TV-safe margins, aspect ratios, and color ranges." },
+      { "title": "Motion Template Design", "description": "Animating templates for quick editing." },
+      { "title": "Live Testing", "description": "Verifying output formatting inside streaming systems." }
+    ],
+    "faq": [
+      { "question": "Are your scoreboard files compatible with vMix or OBS?", "answer": "Yes, we can design overlays in standard PNG/MOV transparency formats or web-based overlays compatible with streaming software." }
+    ]
+  },
+  {
+    "slug": "consultation",
+    "title": "Creative Consultation",
+    "shortDescription": "Offering 1-on-1 strategy sessions on branding, visual designs, and AI integration.",
+    "description": "Unlock clarity and step up your creative game. We offer consultation calls to critique your current brand setup, plan digital strategies, map campaign designs, and demonstrate how to implement AI workflows into your business model.",
+    "price": "₹3,000/hr",
+    "priceDetail": "₹3,000 per hour session",
+    "deliverables": [
+      "1-Hour Video Strategy Call (Google Meet)",
+      "Pre-call audit of your current assets",
+      "Post-call Strategy Action Plan PDF document",
+      "AI Prompt cookbook custom tailored to your business"
+    ],
+    "process": [
+      { "title": "Intake & Audit", "description": "Reviewing your current social media, design, and website assets." },
+      { "title": "1-on-1 Strategy Call", "description": "Diving into actionable changes, UI layouts, and AI options." },
+      { "title": "Summary Delivery", "description": "Sending the checklist action PDF." }
+    ],
+    "faq": [
+      { "question": "Can I record our video call?", "answer": "Yes, you are welcome to record the Google Meet session for your internal reference." }
+    ]
+  }
+]
